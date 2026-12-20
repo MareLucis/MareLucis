@@ -40,9 +40,6 @@ Here are some ideas to get you started:
 
 | 🛰️ Remote Sensing Change Detection | 🎯 Object Detection |
 | :--- | :--- |
-| Bi-temporal satellite & aerial imagery analysis | Small, dense & oriented object detection |
-| Multi-scale spatiotemporal feature fusion | Real-time & Transformer-based detectors (YOLO / DETR) |
-| Robustness to seasonal & illumination pseudo-changes | Aerial & complex-background scene understanding |
 
 ---
 
