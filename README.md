@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 - 🎓 **Education**: 1st-year M.S. student in **Software Engineering**
 - 🛰️ **Research Interests**: **Remote Sensing Change Detection (RSCD)** · **Object Detection** · **Computer Vision**
-- 🌱 **Currently Exploring**: Bi-temporal feature alignment, small/oriented object detection, and Vision Transformers / Mamba for Earth observation
+- 🌱 **Currently Exploring**: Remote Sensing Change Detection/Object Detection
 - 💬 **Open to**: Research discussions, paper reading exchanges, and open-source CV collaborations
 - 📫 **Contact**: l3304335726@gmail.com
 
