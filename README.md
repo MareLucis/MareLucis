@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 - 🛰️ **Research Interests**: **Remote Sensing Change Detection (RSCD)** · **Object Detection** · **Computer Vision**
 - 🌱 **Currently Exploring**: Bi-temporal feature alignment, small/oriented object detection, and Vision Transformers / Mamba for Earth observation
 - 💬 **Open to**: Research discussions, paper reading exchanges, and open-source CV collaborations
-- 📫 **Contact**: `your.email@example.com` *(可替换或删除)*
+//- 📫 **Contact**: `your.email@example.com` *(可替换或删除)*
 
 ---
 
