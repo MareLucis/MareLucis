@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 
 ---
 
-### 🧑‍💻 About Me（Blog：https://marelucis.cn/）
+### 🧑‍💻 About Me|Blog：https://marelucis.cn/
 
 - 🎓 **Education**: 1st-year M.S. student in **Software Engineering**
 - 🛰️ **Research Interests**: **Remote Sensing Change Detection (RSCD)** · **Object Detection** · **Computer Vision**
