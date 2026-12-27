@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 <!-- 顶部渐变波浪横幅（深空蓝-海洋青-生态绿，贴合遥感观测视觉风格） -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:10b981&height=185&section=header&text=Hi%2C%20I'm%20MareLucis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20M.S.%20%7C%20Remote%20Sensing%20%26%20Computer%20Vision&descAlignY=63&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:10b981&height=185&section=header&text=Hi%2C%20I'm%20MareLucis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20M.S.%20%7C%20Remote%20Sensing%20%26amp%3B%20Computer%20Vision&descAlignY=63&descSize=16" width="100%" />
 </p>
 
 <!-- 动态打字机标语 -->
@@ -77,8 +77,8 @@ Here are some ideas to get you started:
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MareLucis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MareLucis&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=MareLucis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MareLucis&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </p>
 
 <!-- 底部波浪 -->
